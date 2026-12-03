@@ -1,0 +1,28 @@
+{
+    "model_type": "VAR",
+    "model_order": 2,
+    "horizon_bulan": 1,
+    "target": "inflation",
+    "endog_cols": [
+        "d_log_oil",
+        "d_log_exchange_rate",
+        "inflation"
+    ],
+    "transformasi": {
+        "log_oil": "first_difference",
+        "log_exchange_rate": "first_difference",
+        "inflation": "level"
+    },
+    "input_dataset": "data_dif",
+    "lag_order": 2,
+    "lag_selection": "AIC",
+    "lag_selection_train_size": 95,
+    "lag_selection_train_start": "2016-02",
+    "lag_selection_train_end": "2023-12",
+    "maxlags": 12,
+    "data_awal": "2016-02",
+    "data_terakhir": "2025-12",
+    "forecast_bulan": "2026-01",
+    "forecast_inflasi": 0.3423,
+    "model_aic": -15.394915920588073
+}
